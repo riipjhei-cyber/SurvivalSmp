@@ -1,0 +1,2 @@
+# SurvivalSmp
+server!
